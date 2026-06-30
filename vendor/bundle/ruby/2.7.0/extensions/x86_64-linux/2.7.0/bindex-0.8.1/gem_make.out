@@ -1,0 +1,15 @@
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/bindex-0.8.1/ext/skiptrace
+/home/fikri/.asdf/installs/ruby/2.7.8/bin/ruby -I /home/fikri/.asdf/installs/ruby/2.7.8/lib/ruby/2.7.0 -r ./siteconf20260630-678650-1sah38g.rb extconf.rb
+creating Makefile
+
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/bindex-0.8.1/ext/skiptrace
+make "DESTDIR=" clean
+
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/bindex-0.8.1/ext/skiptrace
+make "DESTDIR="
+compiling cruby.c
+linking shared-object skiptrace/internal/cruby.so
+
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/bindex-0.8.1/ext/skiptrace
+make "DESTDIR=" install
+/usr/bin/install -c -m 0755 cruby.so ./.gem.20260630-678650-fm6l5d/skiptrace/internal

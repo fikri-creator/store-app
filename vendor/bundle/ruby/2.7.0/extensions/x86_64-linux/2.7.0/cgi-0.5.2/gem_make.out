@@ -1,0 +1,15 @@
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/cgi-0.5.2/ext/cgi/escape
+/home/fikri/.asdf/installs/ruby/2.7.8/bin/ruby -I /home/fikri/.asdf/installs/ruby/2.7.8/lib/ruby/2.7.0 -r ./siteconf20260630-678650-fldiej.rb extconf.rb
+creating Makefile
+
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/cgi-0.5.2/ext/cgi/escape
+make "DESTDIR=" clean
+
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/cgi-0.5.2/ext/cgi/escape
+make "DESTDIR="
+compiling escape.c
+linking shared-object cgi/escape.so
+
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/cgi-0.5.2/ext/cgi/escape
+make "DESTDIR=" install
+/usr/bin/install -c -m 0755 escape.so ./.gem.20260630-678650-dnkgjx/cgi

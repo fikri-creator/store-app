@@ -1,0 +1,15 @@
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/racc-1.8.1/ext/racc/cparse
+/home/fikri/.asdf/installs/ruby/2.7.8/bin/ruby -I /home/fikri/.asdf/installs/ruby/2.7.8/lib/ruby/2.7.0 -r ./siteconf20260630-678650-9143er.rb extconf.rb
+creating Makefile
+
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/racc-1.8.1/ext/racc/cparse
+make "DESTDIR=" clean
+
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/racc-1.8.1/ext/racc/cparse
+make "DESTDIR="
+compiling cparse.c
+linking shared-object racc/cparse.so
+
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/racc-1.8.1/ext/racc/cparse
+make "DESTDIR=" install
+/usr/bin/install -c -m 0755 cparse.so ./.gem.20260630-678650-19ruyks/racc

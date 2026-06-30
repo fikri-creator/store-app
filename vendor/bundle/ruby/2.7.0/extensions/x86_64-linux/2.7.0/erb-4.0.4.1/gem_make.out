@@ -1,0 +1,15 @@
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/erb-4.0.4.1/ext/erb/escape
+/home/fikri/.asdf/installs/ruby/2.7.8/bin/ruby -I /home/fikri/.asdf/installs/ruby/2.7.8/lib/ruby/2.7.0 -r ./siteconf20260630-678650-rne4t0.rb extconf.rb
+creating Makefile
+
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/erb-4.0.4.1/ext/erb/escape
+make "DESTDIR=" clean
+
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/erb-4.0.4.1/ext/erb/escape
+make "DESTDIR="
+compiling escape.c
+linking shared-object erb/escape.so
+
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/erb-4.0.4.1/ext/erb/escape
+make "DESTDIR=" install
+/usr/bin/install -c -m 0755 escape.so ./.gem.20260630-678650-ouyy94/erb

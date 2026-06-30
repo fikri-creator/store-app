@@ -1,0 +1,16 @@
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/stringio-3.2.0/ext/stringio
+/home/fikri/.asdf/installs/ruby/2.7.8/bin/ruby -I /home/fikri/.asdf/installs/ruby/2.7.8/lib/ruby/2.7.0 -r ./siteconf20260630-678650-qmewbv.rb extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/stringio-3.2.0/ext/stringio
+make "DESTDIR=" clean
+
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/stringio-3.2.0/ext/stringio
+make "DESTDIR="
+compiling stringio.c
+linking shared-object stringio.so
+
+current directory: /home/fikri/odin projeck/store-app/blog/vendor/bundle/ruby/2.7.0/gems/stringio-3.2.0/ext/stringio
+make "DESTDIR=" install
+/usr/bin/install -c -m 0755 stringio.so ./.gem.20260630-678650-gp3jw8
